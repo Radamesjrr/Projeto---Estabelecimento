@@ -1,0 +1,107 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    font-family: "Poppins", sans-serif;
+}
+
+.img-logo {
+    width: 5vw;
+    margin: 25px 0px 0px 80px;
+}
+
+nav {
+    display: flex;
+}
+
+.text-main {
+    margin: 80px 0px 20px 80px;
+    width: 50%;
+}
+
+h2 {
+    font-size: 60px;
+    margin-bottom: 0px;
+    color: rgb(72, 72, 72);
+    font-weight: 300;
+}
+
+p {
+    font-size: 20px;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+spam {
+    color: #017143;
+    font-weight: 900;
+}
+
+button {
+    width: 10vw;
+    background-color: #017143;
+    border-radius: 20px;
+    border: none;
+    color: white;
+    padding: 10px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #05824e;
+}
+
+button:active {
+    background-color: #0ab56e;
+}
+
+.img-cup {
+    width: 50%;
+}
+
+.cup-small {
+    width: 300px;
+    margin-left: 430px;
+    position: absolute;
+    bottom: 70px;
+    z-index: 1;
+}
+
+.circle {
+    height: 100%;
+    background-color: #017143;
+    position: absolute;
+    clip-path: circle(500px at right 570px);
+    width: 100%;
+    z-index: -1;
+}
+
+.section-little {
+    width: 100%;
+    margin-left: 42vw;
+    margin-top: 20px;
+}
+
+.img-little1,
+.img-little2,
+.img-little3 {
+    width: 50px;
+    margin-left: 35px;
+    cursor: pointer;
+}
+
+.img-little1:hover {
+    position: relative;
+    top: 5px
+}
+.img-little2:hover {
+    position: relative;
+    top: 5px
+}
+.img-little3:hover {
+    position: relative;
+    top: 5px
+}
